@@ -24,3 +24,12 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+@layer base {
+  h1{
+    @apply text-9xl font-bold;
+  }
+   h2{
+    @apply text-6xl font-semibold;
+  }
+}
